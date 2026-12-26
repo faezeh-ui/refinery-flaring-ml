@@ -1,0 +1,68 @@
+{
+  "threshold": 0.25,
+  "horizon_minutes": 30,
+  "sample_minutes": 15,
+  "feature_cols": [
+    "Temperature",
+    "Pressure",
+    "Flow_Rate",
+    "Load",
+    "P_T_Ratio",
+    "Temp_Roll",
+    "Pres_Roll",
+    "Temp_Delta",
+    "Pressure_Delta",
+    "Hour"
+  ],
+  "metrics": {
+    "auc": 0.8564148148148149,
+    "pr_auc": 0.6616055811268289,
+    "f1": 0.6294416243654822,
+    "precision": 0.5081967213114754,
+    "recall": 0.8266666666666667,
+    "ts_cv_f1_mean": 0.6209981851290797,
+    "ts_cv_f1_std": 0.06687014367671859
+  },
+  "confusion_matrix": [
+    [
+      165,
+      60
+    ],
+    [
+      13,
+      62
+    ]
+  ],
+  "feature_importance": {
+    "Temperature": 0.11469051951463598,
+    "Pressure": 0.15745105604686643,
+    "Flow_Rate": 0.049695567995549014,
+    "Load": 0.05552437458518316,
+    "P_T_Ratio": 0.06770623508394874,
+    "Temp_Roll": 0.18708119554729508,
+    "Pres_Roll": 0.2328213973655414,
+    "Temp_Delta": 0.052566801190817636,
+    "Pressure_Delta": 0.04423691934603598,
+    "Hour": 0.03822593332412663
+  },
+  "train_ranges": {
+    "Temperature": [
+      273.04,
+      323.48
+    ],
+    "Pressure": [
+      92.04,
+      123.52
+    ],
+    "Flow_Rate": [
+      85.13,
+      114.46
+    ],
+    "Load": [
+      69.19,
+      98.53
+    ]
+  },
+  "n_test": 300,
+  "data_note": "Synthetic data - proof of concept, not validated on a real refinery."
+}
